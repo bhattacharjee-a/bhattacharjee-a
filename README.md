@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi — I'm Abhiroop Bhattacharjee 👋
 
-<!--
-**bhattacharjee-a/bhattacharjee-a** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Electronics & Communication engineer** (MTech) with hands-on experience in Python (OOP), MATLAB/Simulink, PID control, optimization (Genetic Algorithms), and data automation. I build reproducible projects that show clean code, unit tests, and practical results — suitable for research and industry.
 
-Here are some ideas to get you started:
+- 🔭 Current: Research on PID tuning & weight-variation effects for multi-objective optimization.
+- 🌱 Learning & practicing: Advanced Python (OOP, packages), git/github workflows, deployment basics.
+- 💼 Internship: Data Analyst / Automation at JPMorgan Chase & Co. (Nov 2024–Mar 2025). :contentReference[oaicite:1]{index=1}
+- 📫 Reach me: a.bhattacharjee1998@gmail.com
+- 🔗 LinkedIn: https://www.linkedin.com/in/abhiroop-bhattacharjee-b084a51b8
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Featured projects
+(🚩 pin these on your profile)
+- **PID-Tuning-Optimization** — Research code + simulations for weight-variation study (MATLAB + Python).  
+- **OOP-Banking-Simulation** — Clean OOP Python project demonstrating classes, tests and CLI.  
+- **Data-Automation-Tools** — Small Python utilities: CSV cleaning, Alteryx pipeline examples and sample notebooks.
+
+---
+
+## Skills
+**Languages & Tools:** Python (OOP), MATLAB, Simulink, Git, GitHub, Alteryx, Tableau, VHDL, HTML/CSS, JS. :contentReference[oaicite:2]{index=2}  
+**Domains:** Control systems (PID), ML basics, optimization algorithms, IoT.
+
+---
+
+## How I structure repos
+- `src/` — code  
+- `tests/` — unit tests (pytest)  
+- `notebooks/` — experiments & visualizations  
+- `docs/` — short usage docs  
+- `README.md`, `requirements.txt`, `.gitignore`, `LICENSE`
+
+---
+
+If you'd like, I will generate the first repo (folder structure + files) as a zip you can download and push.
